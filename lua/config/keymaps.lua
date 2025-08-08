@@ -3,3 +3,4 @@
 -- Add any additional keymaps here
 vim.keymap.set("i", "jl", "<Esc>A;<Esc>", { silent = true })
 vim.keymap.set("i", "jj", "<Esc>", { silent = true })
+vim.keymap.set("i", "<C-l>", "<Tab>", { noremap = true, silent = true })
